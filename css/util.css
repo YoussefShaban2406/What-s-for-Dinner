@@ -1,0 +1,106 @@
+p {
+    margin: 0 !important;
+}
+
+.main-shadow {
+    box-shadow: 0 20px 25px -5px #0000001a, 0 8px 10px -6px #0000001a;
+}
+
+.text-yellow {
+    color: #fdc700 !important;
+}
+
+.text-orange {
+    color: #FF6900 !important;
+}
+
+/* Font Sizes */
+
+.fs-light {
+    font-size: 0.6rem !important;
+}
+
+.fs-smaller {
+    font-size: 0.75rem !important;
+}
+
+/* Font Weights */
+.fw-100 {
+    font-weight: 100 !important;
+}
+
+.fw-200 {
+    font-weight: 200 !important;
+}
+
+.fw-300 {
+    font-weight: 300 !important;
+}
+
+.fw-400 {
+    font-weight: 400 !important;
+}
+
+.fw-500 {
+    font-weight: 500 !important;
+}
+
+.fw-600 {
+    font-weight: 600 !important;
+}
+
+.fw-700 {
+    font-weight: 700 !important;
+}
+
+.fw-800 {
+    font-weight: 800 !important;
+}
+
+.fw-900 {
+    font-weight: 900 !important;
+}
+
+.bg-orange {
+    background-color: #FFEDD4;
+}
+
+.bg-blue {
+    background-color: #F9FAFB;
+}
+
+.text-blue {
+    color: #155DFC;
+}
+
+.bg-yellow {
+    background-color: #FEF9C2;
+}
+
+.bg-red {
+    background-color: #FFE2E2;
+}
+
+.text-red {
+    color: #E7000B;
+}
+
+.bg-green {
+    background-color: #DBFCE7;
+}
+
+.text-green {
+    color: #00A63E;
+}
+
+.bg-pink {
+    background-color: #FCE7F3;
+}
+
+.text-pink {
+    color: #E60076;
+}
+
+.bg-orange700{
+    background-image: linear-gradient(to bottom, #ff6900, #fb2c36);
+}
